@@ -1,0 +1,18 @@
+{
+  "name": "next-level-plugins",
+  "owner": {
+    "name": "Jesse Richards",
+    "email": "jesse@gonextlevelpros.com"
+  },
+  "metadata": {
+    "description": "Next Level Pros plugins for Claude Code — sales coaching, scripting, and operator tooling.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "nlp-sales-coach",
+      "source": "./plugins/nlp-sales-coach",
+      "description": "Analyze and coach sales calls against the Next Level Pros framework, and write scripts in the NLP voice — with a local dashboard for scorecards, history, and an editable coaching prompt."
+    }
+  ]
+}

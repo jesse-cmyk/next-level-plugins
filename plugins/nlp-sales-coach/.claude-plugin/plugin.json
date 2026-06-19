@@ -1,0 +1,16 @@
+{
+  "name": "nlp-sales-coach",
+  "version": "0.1.0",
+  "description": "Coach sales calls and write scripts the Next Level Pros way. Paste a transcript (or point at a recording), get a scored coaching breakdown in a local dashboard, browse past calls, and edit the coaching prompt in-app.",
+  "author": {
+    "name": "Jesse Richards",
+    "email": "jesse@gonextlevelpros.com"
+  },
+  "keywords": [
+    "sales",
+    "coaching",
+    "scripts",
+    "next-level-pros",
+    "call-analysis"
+  ]
+}
